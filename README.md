@@ -26,6 +26,10 @@ Computational physicist (PhD in Materials Science, MSc thesis in Theoretical Phy
   [![Play Live](https://img.shields.io/badge/Play_Live-Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://turku.pages.dev/)  
   Client-side 3D arcade runner and city exploration game reconstructed from OpenStreetMap geometry and open National Land Survey of Finland (NLS) datasets: 2 m terrain elevation, airborne laser-scanned building heights, and orthophoto ground tiles covering central Turku plus a 15 x 10 km streamed wide map reaching Littoinen and Turku Castle. Includes Classic Run, three-chapter Ruska and Varis story campaigns, and crow Free Flight, with procedural PBR facades, Web Worker tile streaming, Meshopt/WebP compressed Blender models, and adaptive quality tuned for desktop browsers (password-protected preview; desktop keyboard and mouse recommended). Built with JavaScript, Three.js, WebGL 2, Python, and Blender.
 
+* **[Abyssal Crypt](https://crypt-x79a.pages.dev/)** — *Browser-Native Pixel-Art Action Roguelite (Early Alpha, Under Active Development)*  
+  [![Play Alpha](https://img.shields.io/badge/Play_Alpha-Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://crypt-x79a.pages.dev/)  
+  Client-side action roguelite built with TypeScript and PixiJS, featuring deterministic seeded runs, dynamic tilemap lighting, companion AI and starlight mechanics, fluid combat feel, and zero-server offline PWA play. **Status: Early Alpha (under active development).** Mechanics, balance, and content are still evolving (best played on PC/desktop with keyboard, mouse, or gamepad; not optimized for mobile devices).
+
 * **[Chroma](https://github.com/kidahatsu/chroma)** — *Local 32-Bit Linear RAW Darkroom & Image Processor*  
   Independent, 100% client-side digital darkroom and RAW photo processor. Features an unbounded 32-bit linear floating-point mathematical pipeline accelerated by WebGPU WGSL compute shaders (with deterministic CPU fallback), Planckian locus white balance, Thomas cubic splines, 8-band circular Gaussian HSL mixing, ASC CDL 3-way color grading, and non-destructive parametric editing with zero cloud dependencies. Built with React 19, TypeScript, and Vite.
 
@@ -34,10 +38,6 @@ Computational physicist (PhD in Materials Science, MSc thesis in Theoretical Phy
 
 * **[VEdit](https://github.com/kidahatsu/vedit)** — *In-Browser Video Editor via WebAssembly*  
   Client-side video editor powered entirely in the browser using FFmpeg WASM, WebCodecs, and WebGPU shaders. Zero server uploads, zero plugins, 100% private local execution. Multi-track trimming, clip concatenation, transforms, and audio processing built with React 19, TypeScript, and Vite.
-
-* **[Abyssal Crypt](https://crypt-x79a.pages.dev/)** — *Browser-Native Pixel-Art Action Roguelite (Early Alpha, Under Active Development)*  
-  [![Play Alpha](https://img.shields.io/badge/Play_Alpha-Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://crypt-x79a.pages.dev/)  
-  Client-side action roguelite built with TypeScript and PixiJS, featuring deterministic seeded runs, dynamic tilemap lighting, companion AI and starlight mechanics, fluid combat feel, and zero-server offline PWA play. **Status: Early Alpha (under active development).** Mechanics, balance, and content are still evolving (best played on PC/desktop with keyboard, mouse, or gamepad; not optimized for mobile devices).
 
 ---
 
