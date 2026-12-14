@@ -20,7 +20,7 @@ Computational physicist (PhD in Materials Science, MSc thesis in Theoretical Phy
 
 * **[Faultline: Atlas of Turning Points](https://faultline.pages.dev/)** — *Interactive 3D/2D Documentary Atlas of Historical Conflicts & Disasters*  
   [![Explore Live](https://img.shields.io/badge/Explore_Live-Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://faultline.pages.dev/)  
-  Static, client-side documentary atlas tracking armed conflicts, natural disasters, and shifting political borders from 1274 BCE to the present. Features MapLibre GL JS 3D globe and 2D Mercator projections, offline-first PMTiles historical borders and shaded relief, chronological playback with Skip Gaps and Country Focus, guided documentary tours, adaptive heatmaps, and local PNG/WebM studio recording with zero backend server. Built with TypeScript, MapLibre GL JS, deck.gl, and Vite.
+  Static, client-side documentary atlas tracking armed conflicts, natural disasters, and shifting political borders from about 2500 BCE to the present. Features MapLibre GL JS 3D globe and 2D Mercator projections, offline-first PMTiles historical borders and shaded relief, chronological playback with Skip Gaps and Country Focus, guided documentary tours, adaptive heatmaps, and local PNG/WebM studio recording with zero backend server. Built with TypeScript, MapLibre GL JS, deck.gl, and Vite.
 
 * **[Turku Cat Runner](https://turku.pages.dev/)**: *Real-World 3D Browser Runner & Aerial Exploration of Turku, Finland*  
   [![Play Live](https://img.shields.io/badge/Play_Live-Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://turku.pages.dev/)  
